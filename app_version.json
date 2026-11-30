@@ -1,5 +1,5 @@
 {
-  "latest_version": "v3.4.8.667",
+  "latest_version": "2.3.001",
   "latest_build": 667,
   "apk_sha256": "77a79f94596402cb1787860669fb71d187701c742aa889c5b09030949519b8d6",
   "source_commit": "9e4d198",
@@ -7,7 +7,7 @@
   "build_type": "PRODUCTION",
   "download_url": "https://raw.githubusercontent.com/alok0248/cinestream_apk_prod/main/app-release.apk",
   "changelog": [
-    "CineStream PRODUCTION is held at v3.4.8.667: the Google Play build is the current release",
+    "Pinned to 2.3.001 (build 667): the Google Play build is the current release, so no in-app update is offered while the store build ships.",
     "No in-app update is offered while the store build ships, so Play installs are never prompted to sideload",
     "Self-update resumes with the next release after the store build lands"
   ]

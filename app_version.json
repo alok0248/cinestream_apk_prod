@@ -1,8 +1,8 @@
 {
   "latest_version": "2.3.001",
   "latest_build": 667,
-  "apk_sha256": "77a79f94596402cb1787860669fb71d187701c742aa889c5b09030949519b8d6",
-  "source_commit": "9e4d198",
+  "apk_sha256": "8a8a9fbbc6152eb5032eb56bedf1f5c59e740bbe8dc9d022165ce624cc6797f8",
+  "source_commit": "8aec14c",
   "min_supported_build": 385,
   "build_type": "PRODUCTION",
   "download_url": "https://raw.githubusercontent.com/alok0248/cinestream_apk_prod/main/app-release.apk",

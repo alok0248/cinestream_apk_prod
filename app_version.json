@@ -1,14 +1,15 @@
 {
-  "latest_version": "2.3.001",
-  "latest_build": 667,
-  "apk_sha256": "df348ee1bd651c3565fbdb138f9f119937df2285bb85ed2dea7440051c75cb73",
-  "source_commit": "5c56b79",
+  "latest_version": "2.7.003",
+  "latest_build": 703,
+  "apk_sha256": "fa8005916f2ef77014013ba167b55eeaa72ee6b89f799e6a5e997c6b2d3d3341",
+  "source_commit": "f5b0a38",
   "min_supported_build": 385,
   "build_type": "PRODUCTION",
   "download_url": "https://raw.githubusercontent.com/alok0248/cinestream_apk_prod/main/app-release.apk",
   "changelog": [
-    "Pinned to 2.3.001 (build 667): the Google Play build is the current release, so no in-app update is offered while the store build ships.",
-    "No in-app update is offered while the store build ships, so Play installs are never prompted to sideload",
-    "Self-update resumes with the next release after the store build lands"
+    "CineStream 2.7.003 (build 703) sideload release",
+    "Expired sessions renew themselves instead of polling a rejected token (the 401 waves on /api/user/sync and /api/notifications)",
+    "Crash reports carry the real build number, so a stack trace maps to the release that produced it",
+    "Built with the same production signing key as 3.7.002, so sideload users update in place"
   ]
 }

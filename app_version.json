@@ -1,15 +1,17 @@
 {
-  "latest_version": "2.7.003",
-  "latest_build": 703,
-  "apk_sha256": "fa8005916f2ef77014013ba167b55eeaa72ee6b89f799e6a5e997c6b2d3d3341",
-  "source_commit": "f5b0a38",
+  "latest_version": "3.4.888",
+  "latest_build": 888,
+  "apk_sha256": "a248e752010bbbafe0508b6d88f9df6c834488f8ae795f53f9bf4cb7a980ff75",
+  "source_commit": "80935d0",
   "min_supported_build": 385,
   "build_type": "PRODUCTION",
   "download_url": "https://raw.githubusercontent.com/alok0248/cinestream_apk_prod/main/app-release.apk",
   "changelog": [
-    "CineStream 2.7.003 (build 703) sideload release",
-    "Expired sessions renew themselves instead of polling a rejected token (the 401 waves on /api/user/sync and /api/notifications)",
-    "Crash reports carry the real build number, so a stack trace maps to the release that produced it",
-    "Built with the same production signing key as 3.7.002, so sideload users update in place"
+    "CineStream 3.4.888 (build 888) sideload release",
+    "Settings > About now shows the active performance mode (LOW END or STANDARD) with the RAM, heap and core budget that selected it",
+    "Low-end devices get a capped forward buffer, a hardware-only WebView player, smaller image caches and two parallel extractors instead of eight",
+    "Memory snapshots are logged on low-end devices and attached to crash reports",
+    "Phones and TVs with memory headroom keep the full-quality path",
+    "Built with the same production signing key as 2.7.003, so sideload users update in place"
   ]
 }

@@ -1,17 +1,16 @@
 {
-  "latest_version": "3.4.888",
-  "latest_build": 888,
-  "apk_sha256": "a248e752010bbbafe0508b6d88f9df6c834488f8ae795f53f9bf4cb7a980ff75",
+  "latest_version": "3.8.000",
+  "latest_build": 890,
+  "apk_sha256": "a122a2326602649393de2de66822ead97f6a14aaa0ce381ad97e1e4f57bcc7cd",
   "source_commit": "80935d0",
   "min_supported_build": 385,
   "build_type": "PRODUCTION",
   "download_url": "https://raw.githubusercontent.com/alok0248/cinestream_apk_prod/main/app-release.apk",
   "changelog": [
-    "CineStream 3.4.888 (build 888) sideload release",
-    "Settings > About now shows the active performance mode (LOW END or STANDARD) with the RAM, heap and core budget that selected it",
-    "Low-end devices get a capped forward buffer, a hardware-only WebView player, smaller image caches and two parallel extractors instead of eight",
-    "Memory snapshots are logged on low-end devices and attached to crash reports",
-    "Phones and TVs with memory headroom keep the full-quality path",
+    "CineStream 3.8.000 (build 890) sideload release",
+    "Settings > About is tidied up: the performance-mode card is gone, leaving App Name, Version, Build Number and Build Date",
+    "The Release Channel header no longer shows a BETA ONLY badge; the channel reads as the app has it enrolled",
+    "Low-end memory and extractor tuning is unchanged and still applies automatically on low-end devices",
     "Built with the same production signing key as 2.7.003, so sideload users update in place"
   ]
 }

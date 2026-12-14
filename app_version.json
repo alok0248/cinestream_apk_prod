@@ -1,16 +1,17 @@
 {
-  "latest_version": "3.8.001",
-  "latest_build": 891,
-  "apk_sha256": "16875bee430bf0300567a08553ee97ca83a992f8cd4f70a543fb6ea724d1a412",
-  "source_commit": "80935d0",
+  "latest_version": "3.8.002",
+  "latest_build": 892,
+  "apk_sha256": "e6762f81eb4b835848fb15fa1f54043874fc97f7d7d152cc54d6f76ff17f9d2b",
+  "source_commit": "396f4eb",
   "min_supported_build": 385,
   "build_type": "PRODUCTION",
   "download_url": "https://raw.githubusercontent.com/alok0248/cinestream_apk_prod/main/app-release.apk",
   "changelog": [
-    "CineStream 3.8.001 (build 891) sideload release",
-    "Fixed the updater getting stuck downloading the APK over and over: CineStream now asks for the 'Install unknown apps' permission before downloading, and opens the Android install prompt straight after the download finishes",
-    "An already downloaded and verified update is reused instead of downloading the same 8 MB again",
-    "A rejected download no longer restarts from every mirror; it reports the exact reason (wrong signature, wrong checksum, wrong package, incomplete download)",
-    "Settings > About stays tidied up: no performance card and no BETA ONLY badge"
+    "CineStream 3.8.002 (build 892) sideload release",
+    "Downloads now run at most 2 at a time and queue the rest; set the slot count in Settings",
+    "HLS and DASH downloads resume after a pause or a network drop, and each file downloads in 4 parallel parts",
+    "The app checks free space before a download starts and warns you when the file does not fit",
+    "A subtitle file (name.language.vtt) is saved next to every download, whichever button starts it",
+    "The download notification shows a Resume button for paused downloads and clears itself when nothing is left to do"
   ]
 }

@@ -1,17 +1,12 @@
 {
-  "latest_version": "3.8.002",
-  "latest_build": 892,
-  "apk_sha256": "e6762f81eb4b835848fb15fa1f54043874fc97f7d7d152cc54d6f76ff17f9d2b",
-  "source_commit": "396f4eb",
+  "latest_version": "3.8.003",
+  "latest_build": 893,
+  "apk_sha256": "d9e1ffe55847ca891898ac9425e78016aa75883107e20503e36d6ce002132fa5",
+  "source_commit": "3fe8edb",
   "min_supported_build": 385,
   "build_type": "PRODUCTION",
   "download_url": "https://raw.githubusercontent.com/alok0248/cinestream_apk_prod/main/app-release.apk",
   "changelog": [
-    "CineStream 3.8.002 (build 892) sideload release",
-    "Downloads now run at most 2 at a time and queue the rest; set the slot count in Settings",
-    "HLS and DASH downloads resume after a pause or a network drop, and each file downloads in 4 parallel parts",
-    "The app checks free space before a download starts and warns you when the file does not fit",
-    "A subtitle file (name.language.vtt) is saved next to every download, whichever button starts it",
-    "The download notification shows a Resume button for paused downloads and clears itself when nothing is left to do"
+    "Detail page: download icon now sits before Settings and opens the Downloads page."
   ]
 }

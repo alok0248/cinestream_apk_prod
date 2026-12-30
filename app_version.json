@@ -1,12 +1,14 @@
 {
-  "latest_version": "3.8.003",
-  "latest_build": 893,
-  "apk_sha256": "d9e1ffe55847ca891898ac9425e78016aa75883107e20503e36d6ce002132fa5",
-  "source_commit": "3fe8edb",
+  "latest_version": "3.8.004",
+  "latest_build": 894,
+  "apk_sha256": "2546d7936297e0ff87d5addd81d6bb74cfc675e863c1cdb2dcacb5b8541b3ce5",
+  "source_commit": "525d7da",
   "min_supported_build": 385,
   "build_type": "PRODUCTION",
   "download_url": "https://raw.githubusercontent.com/alok0248/cinestream_apk_prod/main/app-release.apk",
   "changelog": [
-    "Detail page: download icon now sits before Settings and opens the Downloads page."
+    "Subtitles now stay off after you turn them off, and the remembered subtitle language restores on the next episode.",
+    "Custom subtitle files now load with the correct text encoding.",
+    "The app now reports its real version to the server and asks you to sign in again when a session expires."
   ]
 }
